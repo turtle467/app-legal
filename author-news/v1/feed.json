@@ -108,6 +108,78 @@
       "listed": true,
       "iconBytes": 53081,
       "iconSHA256": "d6e7cb2627d7ce56d00b4cd82e6361a6cc7365329fb6cab1ce08044887e911ab"
+    },
+    {
+      "id": "machimikke",
+      "order": 5,
+      "appStoreID": "6832161106",
+      "name": "まちみっけ",
+      "icon": "icon/machimikke-icon-v1.png",
+      "trailer": {
+        "video": "video/machimikke-v1.mp4",
+        "poster": "poster/machimikke-v1.jpg",
+        "caption": "",
+        "seconds": 29.5,
+        "videoBytes": 2634523,
+        "videoSHA256": "7aac0531e6b70b3b87620af9f8b717e3db772583285a2f5e321691f451a290ae",
+        "posterBytes": 62281,
+        "posterSHA256": "7291851ef1a45b4a8c88e74f3ddc0da3d290ab1f386078f7dbbe7be700aeec7a"
+      },
+      "tagline": "ストリートビューの街で、お題に合う景色を見つけて投票するパーティーゲーム。友だちの発見を見比べて笑えます。",
+      "summary": "世界の街で「お題にぴったり」を見つけてみませんか。同じ街から始めても、見つけるものは人それぞれ。",
+      "points": [
+        {
+          "title": "友だちと遊ぶ",
+          "body": "ルームを作って招待URLを送るだけ。アカウント登録はいりません。アプリの人とブラウザの人も同じルームで遊べます。"
+        },
+        {
+          "title": "遊び方いろいろ",
+          "body": "お題に合うものを探す「お題みっけ」のほか、速さを競う「発見ダッシュ」、景色からお題を当てる「お題当て」など。"
+        },
+        {
+          "title": "1人でも",
+          "body": "作品集モードで、世界の街を歩いてお題に合う景色を集め、最後に見返せます。"
+        }
+      ],
+      "listed": true,
+      "iconBytes": 6255,
+      "iconSHA256": "b26122ad10a48a44a0629c89490e7dd700bec0abaaa0c9d99f0a72067619f631"
+    },
+    {
+      "id": "malt",
+      "order": 6,
+      "appStoreID": "6834774675",
+      "name": "麦と街",
+      "icon": "icon/malt-icon-v1.png",
+      "trailer": {
+        "video": "video/malt-v1.mp4",
+        "poster": "poster/malt-v1.jpg",
+        "caption": "",
+        "seconds": 28.4,
+        "videoBytes": 2435215,
+        "videoSHA256": "92f1723c349472bab929f5038fe2d5161aa5e63c19c892a0413612b8b2277500",
+        "posterBytes": 83630,
+        "posterSHA256": "50525d782948ebabe435b777239f0e84f5a7ee1407c47267420eafcdf0b8b203"
+      },
+      "tagline": "ビール工房の経営シミュレーション。客の好みに合う味を造り、仕込みや販売を自動化して、商店街を育てていきます。",
+      "summary": "ビール工房を継いで、街へ戻ってきたあなた。商店街のみんなの好きな一杯をそろえ、途絶えた祭りをもう一度開こう。",
+      "points": [
+        {
+          "title": "飲み口と香りで選ぶレシピ",
+          "body": "軽い・ふつう・しっかりの飲み口と、控えめ・ほどよい・華やかな香り。組み合わせを選んで仕込みます。"
+        },
+        {
+          "title": "客の好みが手帳に集まる",
+          "body": "同じビールでも客によって反応が変わり、感想や聞いた好みは客の手帳に残ります。"
+        },
+        {
+          "title": "仕込み・瓶詰め・販売を自動化",
+          "body": "最初は自分で仕込み、瓶を詰め、客へ手渡し。利益で設備を改良し、順に自動化できます。"
+        }
+      ],
+      "listed": true,
+      "iconBytes": 50508,
+      "iconSHA256": "fd733608c614a1ff61c7d71afd2f4491ab784866212ef6c009cfae6dab473ee7"
     }
   ],
   "notices": [
