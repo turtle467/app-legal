@@ -110,6 +110,42 @@
       "iconSHA256": "d6e7cb2627d7ce56d00b4cd82e6361a6cc7365329fb6cab1ce08044887e911ab"
     },
     {
+      "id": "hirameki",
+      "order": 4,
+      "appStoreID": "6811995667",
+      "name": "ひらめきクラフト",
+      "icon": "icon/hirameki-icon-v1.png",
+      "trailer": {
+        "video": "video/hirameki-v1.mp4",
+        "poster": "poster/hirameki-v1.jpg",
+        "caption": "",
+        "seconds": 29.4,
+        "videoBytes": 2316282,
+        "videoSHA256": "4552156428bb6e2826b9e8366b486993446c3574d2678fcd5331513ec2a362ff",
+        "posterBytes": 54931,
+        "posterSHA256": "65fe2cd399b7a04bf6519d84078aaf1a0df12b933685b63499a9892f1163e3d5"
+      },
+      "tagline": "素材を組み合わせて、新しいものを発見する合成パズル。火・水・空気・土の4つから、図鑑が少しずつにぎやかになります。",
+      "summary": "植物＋虹＝花。じゃあ、次は何ができる？　はじまりは、火・水・空気・土の4つ。",
+      "points": [
+        {
+          "title": "選んで、組み合わせるだけ",
+          "body": "素材を最大3つ選んで合成。使った素材はなくならないので、気になる組み合わせを何度でも試せます。"
+        },
+        {
+          "title": "かわいい素材は1,000種類以上",
+          "body": "カラフルなクレイ調のイラストがいっぱい。新しい発見も、お気に入りを眺める時間も楽しめます。"
+        },
+        {
+          "title": "迷ったときは、少しだけヒント",
+          "body": "何が作れるか、どう作るか。段階的なヒントで、発見のお手伝いをします。"
+        }
+      ],
+      "listed": true,
+      "iconBytes": 54269,
+      "iconSHA256": "ab9b40ad27ce12e8ddbe3be8fd66a2f12ce24b009df9e3d6bb425bb6bd409082"
+    },
+    {
       "id": "machimikke",
       "order": 5,
       "appStoreID": "6832161106",
@@ -153,6 +189,15 @@
       "date": "",
       "title": "作者のほかのゲームを紹介するページをつくりました",
       "lead": "{app}を遊んでくださって、ありがとうございます。同じ作者がつくったゲームを、短い動画つきで紹介しています。"
+    },
+    {
+      "id": "2026-12-hirameki-release",
+      "kind": "newRelease",
+      "game": "hirameki",
+      "date": "",
+      "title": "新作『ひらめきクラフト』を出しました",
+      "lead": "火・水・空気・土を組み合わせて、新しいものを発見していくパズルです。",
+      "startAt": "2026-12-02T00:00:00+09:00"
     }
   ]
 }
